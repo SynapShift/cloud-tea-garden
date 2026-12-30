@@ -1,0 +1,13 @@
+{
+  "name": "cloud-tea-garden",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A cozy bilingual browser game about a cloud and a tea garden.",
+  "scripts": {
+    "test": "node --test save-store.test.mjs progression.test.mjs i18n.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

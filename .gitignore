@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+.impeccable/
+DEPLOYMENT.md
+*-check.cjs
+check.cjs
+preview-*.png
+!preview-desktop.png
